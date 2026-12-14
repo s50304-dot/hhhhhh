@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>บ้านใจ | แบบทดสอบบุคลิกภาพ Big Five (OCEAN)</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="wrap nav" aria-label="เมนูหลัก">
+    <div class="brand">🌿 บ้านใจ Big Five</div>
+    <div class="tabs">
+      <a href="#home" data-page="home">หน้าหลัก</a>
+      <a href="#quiz" data-page="quiz">แบบทดสอบ</a>
+      <a href="#about" data-page="about">เกี่ยวกับเว็บไซต์</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+
+<!-- ==================== หน้าหลัก ==================== -->
+<section id="home" class="page">
+  <div class="hero">
+    <div>
+      <h1>ค่อย ๆ ทำความรู้จัก<br>ตัวตนของคุณ</h1>
+      <p class="lead">นั่งพักให้สบาย แล้วสำรวจบุคลิกภาพผ่านทฤษฎีองค์ประกอบใหญ่ 5 ด้าน (Big Five) หนึ่งในกรอบแนวคิดที่นักจิตวิทยาใช้ศึกษาวิจัยอย่างกว้างขวาง</p>
+      <a class="btn ghost" href="#quiz">ไปทำแบบทดสอบ</a>
+    </div>
+    <svg viewBox="0 0 420 320" role="img" aria-label="ภาพห้องนั่งเล่นอันสงบ มีเก้าอี้นวม หน้าต่าง และต้นไม้">
+      <path d="M110 250V110a100 100 0 0 1 200 0v140Z" fill="#fffdfa"/>
+      <path d="M124 236V112a86 86 0 0 1 172 0v124Z" fill="#dbe8dc"/>
+      <circle cx="252" cy="92" r="24" fill="#f3dcc0"/>
+      <path d="M124 210q50-46 100-8t72-14v48H124Z" fill="#a9c2a9"/>
+      <path d="M210 26v210M124 132h172" stroke="#fffdfa" stroke-width="6"/>
+      <ellipse cx="210" cy="290" rx="190" ry="20" fill="#e3d0ba"/>
+      <rect x="140" y="160" width="140" height="100" rx="42" fill="#7d9c83"/>
+      <rect x="122" y="212" width="42" height="66" rx="20" fill="#4d6f59"/>
+      <rect x="256" y="212" width="42" height="66" rx="20" fill="#4d6f59"/>
+      <rect x="152" y="228" width="116" height="42" rx="16" fill="#94b199"/>
+      <rect x="180" y="190" width="58" height="46" rx="16" fill="#f1e5d6" transform="rotate(-8 209 213)"/>
+      <path d="M150 276l-6 18M270 276l6 18" stroke="#a9775b" stroke-width="7" stroke-linecap="round"/>
+      <path d="M352 250q-4-70 4-120" stroke="#4d6f59" stroke-width="5" fill="none"/>
+      <g fill="#6f9277">
+        <ellipse cx="338" cy="150" rx="28" ry="13" transform="rotate(35 338 150)"/>
+        <ellipse cx="376" cy="166" rx="28" ry="13" transform="rotate(-35 376 166)"/>
+        <ellipse cx="334" cy="196" rx="30" ry="14" transform="rotate(30 334 196)"/>
+        <ellipse cx="380" cy="212" rx="28" ry="13" transform="rotate(-30 380 212)"/>
+        <ellipse cx="357" cy="125" rx="13" ry="26"/>
+      </g>
+      <path d="M326 244h58l-9 46h-40Z" fill="#c49a7c"/>
+      <path d="M60 288V120" stroke="#a9775b" stroke-width="5"/>
+      <path d="M32 128l14-44h28l14 44Z" fill="#d9bfa3"/>
+    </svg>
+  </div>
+
+  <!-- ส่วนที่ 1 -->
+  <article class="card">
+    <h2>ส่วนที่ 1 : ทฤษฎี Big Five คืออะไร</h2>
+    <p><b>Big Five</b> หรือ <b>องค์ประกอบบุคลิกภาพใหญ่ 5 ด้าน</b> เป็นกรอบแนวคิดที่อธิบายความแตกต่างระหว่างบุคคลด้วย “มิติ” 5 ด้าน แต่ละด้านเป็นเส้นต่อเนื่อง (continuum) คนส่วนใหญ่มักอยู่ช่วงกลาง ไม่ได้สุดขั้วด้านใดด้านหนึ่ง อักษรตัวแรกของทั้ง 5 ด้านในภาษาอังกฤษเรียงกันเป็นคำว่า <b>OCEAN</b></p>
+    <p>ทฤษฎีนี้มีรากฐานจาก <b>สมมติฐานเชิงคำศัพท์ (Lexical Hypothesis)</b> ที่เชื่อว่าลักษณะนิสัยที่สำคัญต่อมนุษย์จะถูกบันทึกไว้เป็นคำในภาษา นักวิจัยจึงรวบรวมคำบรรยายนิสัยจำนวนมาก แล้วใช้สถิติ <b>การวิเคราะห์องค์ประกอบ (Factor Analysis)</b> จัดกลุ่มคำที่มักปรากฏร่วมกัน จนพบกลุ่มหลัก 5 กลุ่มซ้ำ ๆ ในหลายการศึกษา</p>
+    <p class="note">Big Five เป็นทฤษฎีแบบ <b>“ลักษณะนิสัย” (Trait)</b> ไม่ใช่การแบ่งคนเป็น <b>“ประเภท” (Type)</b> ตายตัว ไม่มีคะแนนด้านใดดีหรือแย่โดยตัวมันเอง แต่ละระดับมีทั้งจุดแข็งและเรื่องที่ต้องระวัง</p>
+  </article>
+
+  <article class="card trait" style="--c:#8a86a8">
+    <div class="letter">O</div>
+    <div>
+      <h3>Openness to Experience : การเปิดรับประสบการณ์</h3>
+      <p>ความอยากรู้อยากเห็น จินตนาการ ความสนใจในศิลปะและแนวคิดใหม่ ๆ แบบทดสอบ IPIP ในเว็บนี้เรียกด้านนี้ว่า <b>Intellect/Imagination</b></p>
+      <div class="pair">
+        <div><b>คะแนนสูง</b><br>ช่างคิด ชอบลองของใหม่ สร้างสรรค์ สนใจเรื่องนามธรรม</div>
+        <div><b>คะแนนต่ำ</b><br>ชอบสิ่งที่จับต้องได้ ปฏิบัติได้จริง คุ้นกับวิธีเดิมที่ได้ผล</div>
+      </div>
+      <p class="facets">องค์ประกอบย่อย (ตามแบบวัด NEO-PI-R): จินตนาการ สุนทรียภาพ ความรู้สึก การกระทำ ความคิด ค่านิยม</p>
+    </div>
+  </article>
+
+  <article class="card trait" style="--c:#5f8a70">
+    <div class="letter">C</div>
+    <div>
+      <h3>Conscientiousness : ความมีจิตสำนึก / ความรอบคอบรับผิดชอบ</h3>
+      <p>การควบคุมตนเอง ความเป็นระเบียบ ความมุ่งมั่นสู่เป้าหมาย งานวิจัยพบว่าสัมพันธ์กับผลการเรียนและผลการทำงาน</p>
+      <div class="pair">
+        <div><b>คะแนนสูง</b><br>มีวินัย วางแผน ตรงเวลา แต่บางครั้งอาจเคร่งกับตัวเองเกินไป</div>
+        <div><b>คะแนนต่ำ</b><br>ยืดหยุ่น ทำตามสถานการณ์ แต่อาจผัดวันหรือลืมรายละเอียด</div>
+      </div>
+      <p class="facets">องค์ประกอบย่อย: ความสามารถ ความเป็นระเบียบ การยึดมั่นในหน้าที่ ความมุ่งสัมฤทธิ์ วินัยในตนเอง ความสุขุมรอบคอบ</p>
+    </div>
+  </article>
+
+  <article class="card trait" style="--c:#c48a62">
+    <div class="letter">E</div>
+    <div>
+      <h3>Extraversion : การเปิดเผยตัว</h3>
+      <p>ระดับพลังงานที่มุ่งออกสู่สังคม ความกระตือรือร้น และการแสดงออก</p>
+      <div class="pair">
+        <div><b>คะแนนสูง</b><br>ช่างพูด กล้าแสดงออก มีพลังเมื่อได้อยู่กับผู้คน</div>
+        <div><b>คะแนนต่ำ (Introversion)</b><br>สงบ ชอบคิดก่อนพูด ใช้เวลาส่วนตัวเติมพลัง (ไม่ได้แปลว่าขี้อายเสมอไป)</div>
+      </div>
+      <p class="facets">องค์ประกอบย่อย: ความอบอุ่น การชอบอยู่ร่วมกับผู้อื่น การกล้าแสดงออก ความกระฉับกระเฉง การแสวงหาความตื่นเต้น อารมณ์ด้านบวก</p>
+    </div>
+  </article>
+
+  <article class="card trait" style="--c:#b9837c">
+    <div class="letter">A</div>
+    <div>
+      <h3>Agreeableness : ความเป็นมิตร / ความประนีประนอม</h3>
+      <p>แนวโน้มในการเห็นใจ ไว้วางใจ และให้ความร่วมมือกับผู้อื่น</p>
+      <div class="pair">
+        <div><b>คะแนนสูง</b><br>ใจดี ช่วยเหลือ เข้าอกเข้าใจ แต่อาจปฏิเสธคนไม่ค่อยเป็น</div>
+        <div><b>คะแนนต่ำ</b><br>ตรงไปตรงมา ตั้งคำถาม ชอบแข่งขัน แต่อาจถูกมองว่าแข็ง</div>
+      </div>
+      <p class="facets">องค์ประกอบย่อย: ความไว้วางใจ ความตรงไปตรงมา การเอื้อเฟื้อ การคล้อยตาม ความถ่อมตน ความอ่อนโยน</p>
+    </div>
+  </article>
+
+  <article class="card trait" style="--c:#6e8fa3">
+    <div class="letter">N</div>
+    <div>
+      <h3>Neuroticism : ความอ่อนไหวทางอารมณ์</h3>
+      <p>แนวโน้มที่จะรู้สึกกังวล เครียด หรือหม่นหมอง ด้านตรงข้ามเรียกว่า <b>ความมั่นคงทางอารมณ์ (Emotional Stability)</b></p>
+      <div class="pair">
+        <div><b>คะแนนสูง</b><br>รู้สึกไว เครียดง่าย ระวังความเสี่ยงได้ดี</div>
+        <div><b>คะแนนต่ำ</b><br>ใจเย็น ฟื้นตัวจากความเครียดได้เร็ว แต่อาจมองข้ามสัญญาณเตือน</div>
+      </div>
+      <p class="facets">องค์ประกอบย่อย: ความวิตกกังวล ความโกรธ ความซึมเศร้า ความประหม่า ความหุนหันพลันแล่น ความเปราะบาง</p>
+    </div>
+  </article>
+
+  <div class="cta">
+    <h2>พร้อมสำรวจตัวเองแล้วหรือยัง</h2>
+    <p>คำถาม 50 ข้อ ใช้เวลาประมาณ 10 นาที ไม่มีคำตอบถูกหรือผิด</p>
+    <a class="btn" href="#quiz">เริ่มทำแบบทดสอบ</a>
+  </div>
+
+  <!-- ส่วนที่ 2 -->
+  <article class="card">
+    <h2>ส่วนที่ 2 : ประวัติและพัฒนาการของทฤษฎี</h2>
+    <div class="table-scroll"><table>
+      <tr><th>ปี (ค.ศ.)</th><th>เหตุการณ์สำคัญ</th></tr>
+      <tr><td>1884</td><td>Francis Galton เสนอแนวคิดศึกษาบุคลิกภาพจากคำในพจนานุกรม</td></tr>
+      <tr><td>1936</td><td>Allport และ Odbert รวบรวมคำบรรยายลักษณะบุคคลได้ราว 18,000 คำ</td></tr>
+      <tr><td>1940s</td><td>Raymond Cattell ใช้การวิเคราะห์องค์ประกอบ นำไปสู่แบบวัด 16PF</td></tr>
+      <tr><td>1961–1963</td><td>Tupes และ Christal ตามด้วย Norman พบโครงสร้าง 5 องค์ประกอบ</td></tr>
+      <tr><td>1980s–1990s</td><td>Lewis Goldberg ใช้ชื่อ “Big Five” ส่วน Costa และ McCrae พัฒนาแบบจำลอง Five-Factor Model (FFM) และแบบวัด NEO-PI-R</td></tr>
+      <tr><td>1999 เป็นต้นมา</td><td>โครงการ International Personality Item Pool (IPIP) เผยแพร่ข้อคำถามสาธารณสมบัติให้ใช้ได้เสรี</td></tr>
+    </table></div>
+  </article>
+
+  <article class="card">
+    <h2>ศัพท์วิชาการที่ควรรู้</h2>
+    <div class="grid2">
+      <div><h3>Personality</h3>บุคลิกภาพ คือแบบแผนความคิด อารมณ์ และพฤติกรรมที่ค่อนข้างคงเส้นคงวาของแต่ละคน</div>
+      <div><h3>Trait</h3>ลักษณะนิสัย วัดเป็นระดับมากน้อยบนเส้นต่อเนื่อง</div>
+      <div><h3>State</h3>สภาวะชั่วคราว เช่น กังวลเพราะพรุ่งนี้สอบ ต่างจาก Trait ที่เป็นแนวโน้มระยะยาว</div>
+      <div><h3>Facet</h3>องค์ประกอบย่อยภายในบุคลิกภาพแต่ละด้าน</div>
+      <div><h3>Factor Analysis</h3>วิธีทางสถิติที่จัดกลุ่มตัวแปรที่สัมพันธ์กันให้เป็นองค์ประกอบ</div>
+      <div><h3>Reliability</h3>ความเชื่อมั่น วัดซ้ำแล้วได้ผลใกล้เคียงกันเพียงใด</div>
+      <div><h3>Validity</h3>ความเที่ยงตรง แบบวัดวัดสิ่งที่ตั้งใจจะวัดได้จริงเพียงใด</div>
+      <div><h3>Reverse-keyed item</h3>ข้อคำถามเชิงกลับ ต้องกลับคะแนนก่อนรวม เพื่อลดการตอบแบบเดิมซ้ำ ๆ</div>
+      <div><h3>Self-report</h3>การรายงานตนเอง ผลขึ้นกับความซื่อตรงและการรู้จักตนของผู้ตอบ</div>
+      <div><h3>Heritability</h3>สัดส่วนความแตกต่างในประชากรที่สัมพันธ์กับพันธุกรรม งานศึกษาฝาแฝดพบราว 40–50% สำหรับ Big Five</div>
+      <div><h3>Maturity Principle</h3>แนวโน้มที่คนเมื่ออายุมากขึ้นมักรับผิดชอบ เป็นมิตร และมั่นคงทางอารมณ์ขึ้น</div>
+      <div><h3>Norm</h3>เกณฑ์ปกติ คะแนนของกลุ่มอ้างอิงที่ใช้เปรียบเทียบผลรายบุคคล</div>
+    </div>
+  </article>
+
+  <article class="card">
+    <h2>ประโยชน์ทางจิตวิทยาคลินิก</h2>
+    <ul>
+      <li><b>ทำความเข้าใจผู้รับบริการ (Case Formulation):</b> ช่วยให้เห็นจุดแข็งและความเปราะบาง ก่อนวางแนวทางช่วยเหลือ</li>
+      <li><b>เลือกรูปแบบการบำบัด:</b> เช่น ผู้ที่เปิดรับประสบการณ์สูงอาจสนใจการสำรวจความคิดเชิงลึก ผู้ที่ชอบโครงสร้างอาจเข้ากับกิจกรรมที่มีขั้นตอนชัดเจน</li>
+      <li><b>สร้างสัมพันธภาพเพื่อการบำบัด (Therapeutic Alliance):</b> นักบำบัดปรับวิธีสื่อสารให้เหมาะกับแต่ละคน</li>
+      <li><b>ประเมินความเสี่ยง:</b> Neuroticism สูงสัมพันธ์กับโอกาสเกิดภาวะวิตกกังวลและซึมเศร้า แต่ <u>ไม่ได้แปลว่าป่วย</u></li>
+      <li><b>ความผิดปกติทางบุคลิกภาพ:</b> แบบจำลองทางเลือกใน DSM-5 (Section III) ใช้มิติ 5 ด้าน ได้แก่ Negative Affectivity, Detachment, Antagonism, Disinhibition และ Psychoticism ซึ่งหลายด้านเชื่อมโยงกับ Big Five ส่วน ICD-11 ก็ใช้แนวทางเชิงมิติเช่นกัน</li>
+      <li><b>ส่งเสริมการรู้จักตนเอง:</b> ใช้เป็นภาษากลางในการพูดคุยเรื่องการปรับตัว การเรียน และความสัมพันธ์</li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h2>ทฤษฎีที่เกี่ยวข้องกับประเภทและลักษณะบุคลิกภาพ</h2>
+    <h3>ก. ทฤษฎีแบบแบ่งประเภท (Type Theories)</h3>
+    <div class="grid2">
+      <div><h3>ธาตุอารมณ์ทั้งสี่</h3>สืบจากแนวคิดของ Hippocrates และ Galen แบ่งเป็น Sanguine (ร่าเริง), Choleric (ใจร้อน), Melancholic (ครุ่นคิดเศร้า) และ Phlegmatic (สุขุมเฉื่อย) ปัจจุบันมีคุณค่าเชิงประวัติศาสตร์ ไม่ได้รับการยืนยันทางสรีรวิทยา</div>
+      <div><h3>Psychological Types ของ Carl Jung</h3>เสนอในปี 1921 ว่าคนมีทิศทางพลังงาน (Introversion / Extraversion) และหน้าที่ทางจิต 4 แบบ คือ การคิด ความรู้สึก การรับสัมผัส และการหยั่งรู้</div>
+      <div><h3>MBTI</h3>Myers และ Briggs ต่อยอดจาก Jung เป็น 16 ประเภท ได้รับความนิยมสูง แต่ถูกวิจารณ์ว่าการแบ่งสองขั้วทำให้คนคะแนนใกล้กันอาจได้คนละประเภท และผลทดสอบซ้ำอาจเปลี่ยนได้</div>
+      <div><h3>Type A / Type B</h3>Friedman และ Rosenman แบ่งตามความเร่งรีบ แข่งขัน เทียบกับความผ่อนคลาย เริ่มจากการศึกษาความเสี่ยงโรคหัวใจ ปัจจุบันมองว่าเป็นมิติต่อเนื่องมากกว่า</div>
+    </div>
+    <h3 style="margin-top:22px">ข. ทฤษฎีลักษณะนิสัย (Trait Theories)</h3>
+    <div class="grid2">
+      <div><h3>Gordon Allport</h3>แบ่งลักษณะนิสัยเป็นลักษณะเด่นครอบงำ (Cardinal) ลักษณะแกนกลาง (Central) และลักษณะรอง (Secondary)</div>
+      <div><h3>Raymond Cattell</h3>แยกนิสัยที่สังเกตได้ (Surface traits) กับโครงสร้างเบื้องลึก (Source traits) สรุปเป็น 16 องค์ประกอบ</div>
+      <div><h3>Hans Eysenck (PEN)</h3>เสนอ 3 มิติ คือ Psychoticism, Extraversion และ Neuroticism โดยเชื่อมโยงกับพื้นฐานทางชีวภาพ</div>
+      <div><h3>HEXACO</h3>Ashton และ Lee เสนอ 6 มิติ โดยเพิ่มด้านความซื่อสัตย์-ถ่อมตน (Honesty-Humility)</div>
+    </div>
+  </article>
+
+  <article class="card soft">
+    <h2>ข้อจำกัดที่ควรรู้</h2>
+    <ul>
+      <li>อธิบายว่าคนมีแนวโน้มอย่างไร แต่ไม่ได้อธิบายสาเหตุทั้งหมดว่าทำไม</li>
+      <li>โครงสร้าง 5 ด้านพบในหลายวัฒนธรรม แต่ไม่ได้ชัดเจนเท่ากันทุกภาษาและทุกกลุ่ม</li>
+      <li>ผลจากการตอบด้วยตนเองอาจคลาดเคลื่อนตามอารมณ์หรือความอยากดูดี</li>
+      <li>ไม่ควรใช้ผลแบบทดสอบออนไลน์เพื่อวินิจฉัยโรค หรือตัดสินคุณค่าของใคร</li>
+    </ul>
+    <p class="facets">เอกสารอ้างอิง: Goldberg, L. R. (1992). The development of markers for the Big-Five factor structure. <i>Psychological Assessment, 4</i>, 26–42. · Costa, P. T., &amp; McCrae, R. R. (1992). <i>NEO-PI-R professional manual</i>. · International Personality Item Pool (ipip.ori.org)</p>
+  </article>
+</section>
+
+<!-- ==================== หน้าแบบทดสอบ ==================== -->
+<section id="quiz" class="page">
+  <div id="quiz-area">
+    <div class="card soft" style="margin-top:0">
+      <h2>แบบทดสอบ : คุณรู้จักตัวเองแค่ไหน</h2>
+      <p>ตอบตามตัวตน <b>ที่เป็นอยู่ตอนนี้</b> ไม่ใช่แบบที่อยากเป็น โดยลองเทียบกับคนเพศเดียวกันและอายุใกล้กันที่คุณรู้จัก คำตอบประมวลผลในเครื่องของคุณเท่านั้น เว็บนี้ไม่ได้ส่งหรือเก็บข้อมูลไว้ที่เซิร์ฟเวอร์</p>
+    </div>
+    <div style="margin-top:24px">
+      <div class="progress"><span id="progress-bar"></span></div>
+      <div class="progress-text"><span id="page-label"></span><span id="count-label"></span></div>
+    </div>
+    <div id="questions"></div>
+    <div class="quiz-nav">
+      <button type="button" class="btn ghost" id="prev">ย้อนกลับ</button>
+      <button type="button" class="btn" id="next">หน้าถัดไป</button>
+    </div>
+    <p class="hint" id="hint" aria-live="polite"></p>
+  </div>
+  <div id="result" class="hidden"></div>
+</section>
+
+<!-- ==================== หน้าเกี่ยวกับเว็บไซต์ ==================== -->
+<section id="about" class="page">
+  <div class="card soft" style="margin-top:0">
+    <h2>เกี่ยวกับเว็บไซต์</h2>
+    <p>เว็บไซต์นี้จัดทำขึ้นเพื่อให้ความรู้เรื่องทฤษฎีบุคลิกภาพ Big Five และเป็นพื้นที่สบาย ๆ ให้นักเรียนได้สำรวจและทำความเข้าใจตนเอง แบบทดสอบดัดแปลงและแปลเป็นภาษาไทยจาก IPIP 50-item Big-Five Factor Markers</p>
+    <p>ฉบับภาษาไทยนี้ปรับถ้อยคำเพื่อการเรียนรู้ ยังไม่ผ่านการตรวจสอบคุณภาพเครื่องมือทางจิตวิทยา</p>
+  </div>
+
+  <h2 style="margin-top:34px">ผู้จัดทำ</h2>
+
+  <!-- ใส่รูป: วางไฟล์ noppanat.jpg และ parintorn.jpg ไว้โฟลเดอร์เดียวกับ index.html -->
+  <article class="card person">
+    <div class="photo">พื้นที่ใส่รูป<br>noppanat.jpg
+      <img src="noppanat.jpg" alt="รูปนายนพณัฐ เนียมเปรม" onerror="this.remove()">
+    </div>
+    <div>
+      <h3>นายนพณัฐ เนียมเปรม</h3>
+      <p>นักเรียนชั้นมัธยมศึกษาปีที่ 6 ห้อง 2<br>สายการเรียนวิทยาศาสตร์ คณิตศาสตร์ คอมพิวเตอร์</p>
+      <span class="badge">ผู้จัดทำ</span>
+    </div>
+  </article>
+
+  <article class="card person">
+    <div class="photo">พื้นที่ใส่รูป<br>parintorn.jpg
+      <img src="parintorn.jpg" alt="รูปนายปรินทร ปาจรีย์" onerror="this.remove()">
+    </div>
+    <div>
+      <h3>นายปรินทร ปาจรีย์</h3>
+      <p>นักเรียนชั้นมัธยมศึกษาปีที่ 6 ห้อง 2<br>สายการเรียนวิทยาศาสตร์ คณิตศาสตร์ คอมพิวเตอร์</p>
+      <span class="badge">ผู้จัดทำ</span>
+    </div>
+  </article>
+</section>
+</main>
+
+<footer>🌿 บ้านใจ Big Five · จัดทำเพื่อการศึกษา ไม่ใช่เครื่องมือวินิจฉัยทางการแพทย์</footer>
+
+<script>
+/* ===== คำถาม: [ข้อความ, ด้าน, ทิศทางคะแนน]  แก้ข้อความได้ตามต้องการ แต่ห้ามสลับด้าน/ทิศทาง ===== */
+const QUESTIONS = [
+  ["ฉันเป็นตัวสร้างสีสันให้วงเวลาอยู่กับเพื่อน ๆ","E",1],
+  ["ฉันไม่ค่อยใส่ใจว่าคนอื่นจะเป็นอย่างไร","A",-1],
+  ["ฉันเตรียมตัวพร้อมเสมอ เช่น จัดของที่ต้องใช้ไว้ก่อนไปโรงเรียน","C",1],
+  ["ฉันเครียดง่าย โดยเฉพาะตอนงานเยอะหรือใกล้สอบ","ES",-1],
+  ["ฉันรู้คำศัพท์เยอะ และเลือกใช้คำได้หลากหลาย","O",1],
+  ["ฉันเป็นคนไม่ค่อยพูด","E",-1],
+  ["ฉันสนใจเรื่องราวและความเป็นไปของคนรอบตัว","A",1],
+  ["ฉันชอบวางข้าวของทิ้งไว้เรี่ยราด","C",-1],
+  ["ส่วนใหญ่ฉันรู้สึกผ่อนคลาย สบาย ๆ","ES",1],
+  ["ฉันรู้สึกว่าแนวคิดหรือทฤษฎีที่เป็นนามธรรมเข้าใจยาก","O",-1],
+  ["ฉันรู้สึกสบายใจเวลาอยู่ท่ามกลางผู้คน","E",1],
+  ["ฉันมักพูดจาดูถูกหรือแซะคนอื่นให้เจ็บใจ","A",-1],
+  ["ฉันใส่ใจรายละเอียด เช่น ตรวจทานงานก่อนส่งครู","C",1],
+  ["ฉันเป็นคนคิดมาก กังวลกับเรื่องต่าง ๆ","ES",-1],
+  ["ฉันมีจินตนาการกว้างไกล นึกภาพในหัวได้ชัด","O",1],
+  ["ฉันชอบอยู่เบื้องหลังมากกว่าออกหน้า","E",-1],
+  ["ฉันเข้าใจและเห็นใจความรู้สึกของคนอื่น","A",1],
+  ["ฉันมักทำให้เรื่องต่าง ๆ วุ่นวายหรือเสียหาย","C",-1],
+  ["ฉันไม่ค่อยรู้สึกเศร้าหรือหม่นหมอง","ES",1],
+  ["ฉันไม่สนใจเรื่องแนวคิดหรือคำถามเชิงลึก","O",-1],
+  ["ฉันมักเป็นฝ่ายเริ่มชวนคุยก่อน","E",1],
+  ["ฉันไม่สนใจจะรับฟังปัญหาของคนอื่น","A",-1],
+  ["เมื่อมีการบ้านหรืองานบ้าน ฉันรีบทำให้เสร็จ","C",1],
+  ["ฉันถูกรบกวนจิตใจหรือหวั่นไหวได้ง่าย","ES",-1],
+  ["ฉันมักมีความคิดดี ๆ เสนอให้กลุ่ม","O",1],
+  ["ฉันมักไม่ค่อยมีอะไรจะพูด","E",-1],
+  ["ฉันเป็นคนใจอ่อน ขี้สงสาร","A",1],
+  ["ฉันมักลืมเก็บของเข้าที่เดิม","C",-1],
+  ["ฉันอารมณ์เสียง่ายเมื่อมีเรื่องไม่ได้ดั่งใจ","ES",-1],
+  ["ฉันเป็นคนไม่ค่อยมีจินตนาการ","O",-1],
+  ["เวลามีงานโรงเรียนหรืองานสังสรรค์ ฉันคุยกับคนได้หลายกลุ่ม","E",1],
+  ["จริง ๆ แล้วฉันไม่ค่อยสนใจคนอื่น","A",-1],
+  ["ฉันชอบความเป็นระเบียบเรียบร้อย","C",1],
+  ["อารมณ์ของฉันเปลี่ยนบ่อย","ES",-1],
+  ["ฉันเข้าใจสิ่งต่าง ๆ ได้เร็ว","O",1],
+  ["ฉันไม่ชอบทำตัวให้เป็นจุดสนใจ","E",-1],
+  ["ฉันยอมสละเวลาเพื่อคนอื่น เช่น ช่วยติวให้เพื่อน","A",1],
+  ["ฉันมักเลี่ยงหน้าที่ของตัวเอง เช่น เวรทำความสะอาดหรืองานกลุ่ม","C",-1],
+  ["ฉันมีอารมณ์แปรปรวนขึ้น ๆ ลง ๆ อยู่บ่อย","ES",-1],
+  ["ฉันชอบใช้คำศัพท์ยาก ๆ","O",1],
+  ["ฉันไม่ติดอะไรถ้าต้องเป็นจุดสนใจ เช่น ออกไปพูดหน้าห้อง","E",1],
+  ["ฉันสัมผัสได้ว่าคนอื่นกำลังรู้สึกอย่างไร","A",1],
+  ["ฉันทำตามตารางเวลาที่วางไว้","C",1],
+  ["ฉันรำคาญหรือหงุดหงิดง่าย","ES",-1],
+  ["ฉันชอบใช้เวลาคิดทบทวนเรื่องต่าง ๆ","O",1],
+  ["ฉันมักเงียบเวลาอยู่กับคนที่ไม่คุ้นเคย","E",-1],
+  ["ฉันทำให้คนรอบข้างรู้สึกสบายใจ","A",1],
+  ["ฉันทำงานอย่างพิถีพิถัน ละเอียดถี่ถ้วน","C",1],
+  ["ฉันรู้สึกเศร้าหรือดาวน์อยู่บ่อย ๆ","ES",-1],
+  ["ฉันมีไอเดียอยู่เต็มหัว","O",1]
+];
+
+const CHOICES = ["ไม่เห็นด้วยอย่างยิ่ง","ไม่เห็นด้วยเล็กน้อย","ปานกลาง","เห็นด้วยเล็กน้อย","เห็นด้วยอย่างยิ่ง"];
+const PER_PAGE = 6;
+const TOTAL_PAGES = Math.ceil(QUESTIONS.length / PER_PAGE);
+
+const TRAITS = {
+  O:{name:"การเปิดรับประสบการณ์ (Openness)", color:"#8a86a8", title:"นักคิดช่างจินตนาการ", text:{
+    high:"คุณอยากรู้อยากเห็น ชอบคิดสิ่งใหม่ และสนุกกับแนวคิดที่ซับซ้อน ลองเลือกหนึ่งไอเดียมาลงมือทำให้จบ",
+    mid:"คุณเปิดรับสิ่งใหม่พอประมาณ และยังให้คุณค่ากับวิธีที่ใช้ได้จริง",
+    low:"คุณชอบสิ่งที่ชัดเจนและนำไปใช้ได้จริง การเรียนผ่านตัวอย่างและการลงมือทำน่าจะช่วยได้"}},
+  C:{name:"ความรอบคอบรับผิดชอบ (Conscientiousness)", color:"#5f8a70", title:"นักวางแผนผู้มุ่งมั่น", text:{
+    high:"คุณมีระเบียบ วินัย และรับผิดชอบ อย่าลืมให้เวลาพักและยอมให้บางอย่างไม่สมบูรณ์แบบได้",
+    mid:"คุณจัดการหน้าที่ได้พอเหมาะ และยืดหยุ่นตามสถานการณ์",
+    low:"คุณยืดหยุ่นและเป็นธรรมชาติ ลองใช้รายการสิ่งที่ต้องทำหรือแบ่งงานเป็นชิ้นเล็ก ๆ"}},
+  E:{name:"การเปิดเผยตัว (Extraversion)", color:"#c48a62", title:"ผู้เติมสีสันให้วงสนทนา", text:{
+    high:"คุณได้พลังจากผู้คนและกล้าแสดงออก ลองเว้นจังหวะให้คนที่เงียบกว่าได้พูดด้วย",
+    mid:"คุณอยู่ได้ทั้งในวงเพื่อนและในเวลาส่วนตัว ปรับตัวตามบรรยากาศ",
+    low:"คุณสุขุม ชอบความสงบและความสัมพันธ์ที่ลึกซึ้ง เวลาส่วนตัวคือการชาร์จพลังของคุณ"}},
+  A:{name:"ความเป็นมิตร (Agreeableness)", color:"#b9837c", title:"เพื่อนผู้อ่อนโยน", text:{
+    high:"คุณเห็นใจและชอบช่วยเหลือ อย่าลืมว่าการปฏิเสธอย่างสุภาพก็เป็นเรื่องที่ทำได้",
+    mid:"คุณสมดุลระหว่างการเห็นใจผู้อื่นกับการรักษาจุดยืนของตัวเอง",
+    low:"คุณตรงไปตรงมาและคิดเชิงวิพากษ์ การถามความรู้สึกอีกฝ่ายก่อนจะช่วยให้สื่อสารราบรื่นขึ้น"}},
+  N:{name:"ความอ่อนไหวทางอารมณ์ (Neuroticism)", color:"#6e8fa3", title:"ผู้มีหัวใจละเอียดอ่อน", text:{
+    high:"ช่วงนี้คุณอาจรับรู้ความเครียดได้ไว การพูดคุยกับคนที่ไว้ใจ ครูแนะแนว หรือผู้เชี่ยวชาญช่วยได้มาก",
+    mid:"คุณมีความกังวลบ้างตามสถานการณ์ และรับมือได้ในระดับกลาง",
+    low:"คุณค่อนข้างใจเย็นและมั่นคง เป็นที่พึ่งให้คนอื่นได้ดี"}}
+};
+const ORDER = ["O","C","E","A","N"];
+
+const $ = id => document.getElementById(id);
+let answers = Array(QUESTIONS.length).fill(0);
+let current = 0;
+let finished = false;
+
+try {
+  const saved = JSON.parse(sessionStorage.getItem("bigfive"));
+  if (saved && saved.answers.length === QUESTIONS.length) ({answers, current, finished} = saved);
+} catch (e) {}
+function save() {
+  try { sessionStorage.setItem("bigfive", JSON.stringify({answers, current, finished})); } catch (e) {}
+}
+
+/* ===== สลับหน้า ===== */
+function showPage() {
+  const id = ["home","quiz","about"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "home";
+  document.querySelectorAll(".page").forEach(p => p.classList.toggle("active", p.id === id));
+  document.querySelectorAll(".tabs a").forEach(a => {
+    const on = a.dataset.page === id;
+    a.classList.toggle("active", on);
+    if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
+  window.scrollTo({top:0, behavior:"instant"});
+}
+window.addEventListener("hashchange", showPage);
+
+/* ===== แบบทดสอบ ===== */
+function pageRange() {
+  const start = current * PER_PAGE;
+  return [start, Math.min(start + PER_PAGE, QUESTIONS.length)];
+}
+function renderQuiz() {
+  const [start, end] = pageRange();
+  let html = "";
+  for (let i = start; i < end; i++) {
+    html += `<div class="question"><fieldset><legend class="q-text">${i+1}. ${QUESTIONS[i][0]}</legend><div class="choices">` +
+      CHOICES.map((label, v) => `<label class="choice"><input type="radio" name="q${i}" value="${v+1}" ${answers[i]===v+1?"checked":""}><span><b>${v+1}</b>${label}</span></label>`).join("") +
+      `</div></fieldset></div>`;
+  }
+  $("questions").innerHTML = html;
+  updateStatus();
+}
+function updateStatus() {
+  const [start, end] = pageRange();
+  const left = answers.slice(start, end).filter(a => !a).length;
+  const done = answers.filter(Boolean).length;
+  $("progress-bar").style.width = (done / QUESTIONS.length * 100) + "%";
+  $("page-label").textContent = `หน้า ${current+1} จาก ${TOTAL_PAGES}`;
+  $("count-label").textContent = `ตอบแล้ว ${done}/${QUESTIONS.length} ข้อ`;
+  $("prev").disabled = current === 0;
+  $("next").disabled = left > 0;
+  $("next").textContent = current === TOTAL_PAGES - 1 ? "ดูผลลัพธ์" : "หน้าถัดไป";
+  $("hint").textContent = left ? `ยังเหลืออีก ${left} ข้อในหน้านี้` : "";
+}
+$("questions").addEventListener("change", e => {
+  answers[Number(e.target.name.slice(1))] = Number(e.target.value);
+  updateStatus(); save();
+});
+function turn(step) {
+  current += step; save(); renderQuiz();
+  $("quiz").scrollIntoView();
+}
+$("prev").addEventListener("click", () => turn(-1));
+$("next").addEventListener("click", () => {
+  if (current < TOTAL_PAGES - 1) return turn(1);
+  finished = true; save(); renderResult();
+  window.scrollTo({top:0});
+});
+
+/* ===== คำนวณคะแนน: ข้อ + ได้ 1–5, ข้อ − กลับคะแนนเป็น 6 − คำตอบ ===== */
+function calculate() {
+  const sum = {O:0, C:0, E:0, A:0, ES:0};
+  QUESTIONS.forEach(([, trait, key], i) => sum[trait] += key === 1 ? answers[i] : 6 - answers[i]);
+  /* OCEAN ใช้ Neuroticism ซึ่งเป็นด้านกลับของ Emotional Stability (ช่วง 10–50) */
+  return {O:sum.O, C:sum.C, E:sum.E, A:sum.A, N:60 - sum.ES};
+}
+const level = s => s >= 37 ? "high" : s >= 24 ? "mid" : "low";
+const LEVEL_TH = {high:"ค่อนข้างสูง", mid:"ปานกลาง", low:"ค่อนข้างต่ำ"};
+
+function radar(scores) {
+  const point = (i, r) => {
+    const a = -Math.PI/2 + i * 2*Math.PI/5;
+    return [220 + r*Math.cos(a), 190 + r*Math.sin(a)];
+  };
+  const ring = r => ORDER.map((_, i) => point(i, r).join(",")).join(" ");
+  let svg = `<svg class="radar" viewBox="0 0 440 360" role="img" aria-label="กราฟใยแมงมุมแสดงคะแนน OCEAN">`;
+  [28,56,84,112,140].forEach(r => svg += `<polygon points="${ring(r)}" fill="none" stroke="#cbdbcb"/>`);
+  svg += `<polygon points="${ORDER.map((t,i) => point(i, scores[t]/50*140).join(",")).join(" ")}" fill="rgba(125,156,131,.45)" stroke="#4d6f59" stroke-width="3"/>`;
+  ORDER.forEach((t,i) => {
+    const [x,y] = point(i, 164);
+    svg += `<text x="${x}" y="${y+6}" text-anchor="middle" font-size="18" font-weight="700" fill="#2f4a3a">${t} ${scores[t]}</text>`;
+  });
+  return svg + "</svg>";
+}
+
+function renderResult() {
+  const scores = calculate();
+  /* ลักษณะเด่น = ด้านคะแนนสูงสุดใน O C E A (ไม่นับ N) ที่อยู่ระดับค่อนข้างสูง */
+  const positive = ["O","C","E","A"];
+  const max = Math.max(...positive.map(t => scores[t]));
+  const top = positive.filter(t => scores[t] === max && level(max) === "high");
+  const title = top.length ? top.map(t => TRAITS[t].title).join(" และ ") : "ผู้มีความสมดุลหลากหลาย";
+
+  $("result").innerHTML = `
+    <div class="card soft" style="margin-top:0;text-align:center">
+      <p>ภาพบุคลิกภาพของคุณ</p>
+      <h2>${title}</h2>
+      <p class="facets">ชื่อเรียกนี้สรุปจากด้านที่เด่นเพื่อให้จำง่าย Big Five ไม่ได้แบ่งคนเป็นประเภทตายตัว</p>
+      ${radar(scores)}
+    </div>
+    ${ORDER.map(t => {
+      const s = scores[t], lv = level(s), tr = TRAITS[t];
+      return `<article class="card" style="--c:${tr.color}">
+        <div class="score-head"><h3>${t} · ${tr.name}</h3><span class="badge">${LEVEL_TH[lv]} · ${s}/50</span></div>
+        <div class="bar"><span style="width:${(s-10)/40*100}%"></span></div>
+        <p>${tr.text[lv]}</p></article>`;
+    }).join("")}
+    <p class="note" style="margin-top:24px">ระดับคะแนน (10–23 ค่อนข้างต่ำ, 24–36 ปานกลาง, 37–50 ค่อนข้างสูง) เป็นการแบ่งช่วงเพื่อการเรียนรู้ ไม่ใช่เกณฑ์ปกติของคนไทย และไม่ใช่การวินิจฉัย หากรู้สึกเครียดหรือเศร้าจนกระทบชีวิตประจำวัน คุยกับครูแนะแนว ผู้ปกครอง หรือโทรสายด่วนสุขภาพจิต <b>1323</b> ได้</p>
+    <div class="actions">
+      <button type="button" class="btn" id="retry">ทำแบบทดสอบใหม่</button>
+      <button type="button" class="btn ghost" onclick="window.print()">พิมพ์ / บันทึกผล</button>
+    </div>`;
+  $("quiz-area").classList.add("hidden");
+  $("result").classList.remove("hidden");
+  $("retry").addEventListener("click", () => {
+    answers = Array(QUESTIONS.length).fill(0); current = 0; finished = false; save();
+    $("result").classList.add("hidden");
+    $("quiz-area").classList.remove("hidden");
+    renderQuiz(); window.scrollTo({top:0});
+  });
+}
+
+renderQuiz();
+if (finished) renderResult();
+showPage();
+</script>
+</body>
+</html>
